@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio BTS SIO — Yanis</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navigation principale -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigation principale">
+      <a href="#accueil" class="brand">Yanis<span>.SIO</span></a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#realisations">Réalisations</a></li>
+        <li><a href="#stages">Stages</a></li>
+        <li><a href="#veille">Veille technologique</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Accueil -->
+    <section id="accueil" class="hero">
+      <div class="container hero-content">
+        <p class="badge">BTS Services Informatiques aux Organisations (SIO)</p>
+        <h1>Bonjour, je suis <span>Yanis</span></h1>
+        <p class="subtitle">Étudiant en informatique — Conception d'architectures, développement web et administration système & réseau.</p>
+        <div class="hero-actions">
+          <a href="#realisations" class="btn btn-primary">Voir mes réalisations</a>
+          <a href="#cv" class="btn btn-outline">Consulter mon CV</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. À propos -->
+    <section id="apropos" class="section">
+      <div class="container">
+        <h2>À propos</h2>
+        <div class="card">
+          <p>Actuellement étudiant en <strong>BTS SIO</strong>, je développe mes compétences à travers des projets techniques concrets alliant conception d'architecture, développement d'applications web et mise en place d'infrastructures réseau.</p>
+          <p><strong>Objectifs professionnels :</strong> Valider mon diplôme en consolidant une maîtrise pratique de la gestion de projet informatique, de la virtualisation et du développement web sécurisé, avant de poursuivre vers un cursus supérieur (Bachelor / Master) ou d'intégrer une équipe technique.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Compétences -->
+    <section id="competences" class="section section-alt">
+      <div class="container">
+        <h2>Compétences</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Développement Web & Applicatif</h3>
+            <ul>
+              <li>HTML5, CSS3 (Responsive Design), JavaScript</li>
+              <li>PHP / Node.js, architecture Frontend / Backend</li>
+              <li>Bases de données relationnelles (MySQL / PostgreSQL)</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Systèmes, Réseaux & Virtualisation</h3>
+            <ul>
+              <li>Administration Linux & Windows Server</li>
+              <li>Virtualisation (Proxmox, VMware)</li>
+              <li>Adressage IP, DNS, DHCP, routage, pare-feu, tests réseau (ping)</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Outils & Méthodes</h3>
+            <ul>
+              <li>Gestion de versions : Git & GitHub / GitHub Desktop</li>
+              <li>Gestion de projet en équipe : Trello, documentation technique</li>
+              <li>Veille technologique et cybersécurité de base (HTTPS/SSL)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Réalisations (dont fiche détaillée NovaSpace) -->
+    <section id="realisations" class="section">
+      <div class="container">
+        <h2>Réalisations</h2>
+        <article class="card project-card">
+          <div class="project-header">
+            <div>
+              <span class="tag">Projet en binôme • En cours</span>
+              <h3>NovaSpace — Application web de gestion et réservation de salles & matériel</h3>
+            </div>
+          </div>
+
+          <div class="project-grid">
+            <div>
+              <h4>Contexte du projet</h4>
+              <p>Projet réalisé en binôme dans le cadre du BTS SIO visant à concevoir, déployer et sécuriser une solution complète de gestion et de réservation de salles et de matériel informatique.</p>
+
+              <h4>Objectifs</h4>
+              <ul>
+                <li>Permettre aux utilisateurs de consulter et réserver des salles ou équipements en ligne.</li>
+                <li>Offrir une interface d'administration sécurisée et une infrastructure multi-machines fiable.</li>
+              </ul>
+
+              <h4>Technologies utilisées</h4>
+              <ul>
+                <li><strong>Applicatif :</strong> HTML5, CSS3, JavaScript, PHP / Node.js, MySQL / PostgreSQL.</li>
+                <li><strong>Infrastructure :</strong> Hyperviseur (Proxmox / VMware), 3 VM Linux (Web, Applicatif, BDD), Nginx/Apache, SSL/HTTPS.</li>
+                <li><strong>Collaboration :</strong> Trello, GitHub Desktop.</li>
+              </ul>
+            </div>
+
+            <div>
+              <h4>Étapes de réalisation</h4>
+              <ol>
+                <li>Analyse des besoins et définition de l'architecture globale (séparation applicative et infrastructure).</li>
+                <li>Validation du schéma technique (VM1 Web, VM2 Applicatif, VM3 BDD) et mise en place du suivi sur Trello.</li>
+                <li><em>À venir en TP :</em> Création des VM, plan d'adressage IP, configuration réseau et tests de connectivité (<code>ping</code>).</li>
+              </ol>
+
+              <h4>Difficultés rencontrées & Solutions</h4>
+              <p><strong>Difficulté :</strong> Harmoniser deux approches différentes du schéma d'architecture entre le volet applicatif et le volet infrastructure.</p>
+              <p><strong>Solution :</strong> Confrontation des deux propositions, fusion des explications techniques dans une architecture unifiée et découpage clair des tâches sur Trello.</p>
+
+              <h4>Résultat final & Compétences acquises</h4>
+              <p>Architecture fonctionnelle et technique validée, prête pour le déploiement en environnement de lab. Compétences mobilisées : <em>Gérer le patrimoine informatique</em>, <em>Travailler en mode projet</em>, <em>Mettre à disposition un service informatique</em>.</p>
+            </div>
+          </div>
+
+          <!-- Emplacement pour captures d'écran -->
+          <div class="screenshot-placeholder">
+            <p><strong>Preuves & Captures d'écran :</strong> Emplacement prévu pour le schéma d'architecture NovaSpace et les futures captures des tests réseau (<code>ping</code>, configuration IP, machines virtuelles).</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Stages -->
+    <section id="stages" class="section section-alt">
+      <div class="container">
+        <h2>Stages</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Stage de 1ère année — BTS SIO</h3>
+            <p class="meta">Entreprise : [Nom de l'entreprise] • Durée : 5 à 6 semaines</p>
+            <p><strong>Missions effectuées :</strong> Support utilisateurs, maintenance du parc informatique, participation à la documentation et découverte de l'infrastructure réseau.</p>
+          </article>
+          <article class="card">
+            <h3>Stage de 2ème année — BTS SIO</h3>
+            <p class="meta">Entreprise : [À compléter] • Durée : 5 à 6 semaines</p>
+            <p><strong>Missions prévues :</strong> Déploiement ou développement d'une solution technique répondant aux besoins de l'organisation d'accueil.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Veille technologique -->
+    <section id="veille" class="section">
+      <div class="container">
+        <h2>Veille technologique</h2>
+        <div class="card">
+          <h3>Sujet étudié : La virtualisation légère et la sécurisation des architectures web</h3>
+          <p><strong>Outils de veille utilisés :</strong> Flux RSS (Feedly), alertes Google, documentation officielle et sites spécialisés en cybersécurité et administration système.</p>
+          <p><strong>Synthèse :</strong> Suivi des bonnes pratiques d'isolation des services (séparation serveur web, serveur applicatif et base de données), généralisation du chiffrement TLS/HTTPS et durcissement des serveurs Linux.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CV -->
+    <section id="cv" class="section section-alt">
+      <div class="container">
+        <h2>Curriculum Vitae</h2>
+        <div class="card cv-box">
+          <p>Consultez ou téléchargez mon CV complet au format PDF pour retrouver le détail de ma formation, mes expériences et mes compétences techniques.</p>
+          <div class="hero-actions">
+            <a href="assets/CV_Yanis_BTS_SIO.pdf" target="_blank" rel="noopener" class="btn btn-primary">Consulter le CV (PDF)</a>
+            <a href="assets/CV_Yanis_BTS_SIO.pdf" download class="btn btn-outline">Télécharger le CV</a>
+          </div>
+          <p class="note"><em>Note : Pensez à placer votre fichier <code>CV_Yanis_BTS_SIO.pdf</code> dans le dossier <code>assets/</code>.</em></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Coordonnées professionnelles</h3>
+            <ul class="contact-list">
+              <li><strong>Email professionnel :</strong> yanis.contact@exemple.fr</li>
+              <li><strong>GitHub :</strong> <a href="https://github.com/" target="_blank" rel="noopener">github.com/yanis-sio</a></li>
+              <li><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/" target="_blank" rel="noopener">linkedin.com/in/yanis-sio</a></li>
+            </ul>
+          </div>
+          <form id="contact-form" class="card" novalidate>
+            <h3>Envoyer un message</h3>
+            <label for="name">Nom</label>
+            <input type="text" id="name" name="name" required placeholder="Votre nom" />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="votre.email@exemple.fr" />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Votre message..."></textarea>
+
+            <button type="submit" class="btn btn-primary">Envoyer</button>
+            <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Yanis — Portfolio BTS SIO • Réalisé en HTML5, CSS3 & JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
