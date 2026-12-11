@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio BTS SIO — Yanis</title>
+  <title>Portfolio BTS SIO — Yanis Kouta-Deassio</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -28,13 +28,18 @@
   <main>
     <!-- 1. Accueil -->
     <section id="accueil" class="hero">
-      <div class="container hero-content">
-        <p class="badge">BTS Services Informatiques aux Organisations (SIO)</p>
-        <h1>Bonjour, je suis <span>Yanis</span></h1>
-        <p class="subtitle">Étudiant en informatique — Conception d'architectures, développement web et administration système & réseau.</p>
-        <div class="hero-actions">
-          <a href="#realisations" class="btn btn-primary">Voir mes réalisations</a>
-          <a href="#cv" class="btn btn-outline">Consulter mon CV</a>
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <p class="badge">BTS Services Informatiques aux Organisations (SIO)</p>
+          <h1>Bonjour, je suis <span>Yanis Kouta-Deassio</span></h1>
+          <p class="subtitle">Étudiant en informatique — Conception d'architectures, développement web et administration système &amp; réseau.</p>
+          <div class="hero-actions">
+            <a href="#realisations" class="btn btn-primary">Voir le projet NovaSpace</a>
+            <a href="#cv" class="btn btn-outline">Consulter mon CV</a>
+          </div>
+        </div>
+        <div class="hero-photo-wrap">
+          <img src="assets/photo-yanis.png" alt="Portrait de Yanis Kouta-Deassio" class="hero-photo" />
         </div>
       </div>
     </section>
@@ -44,8 +49,9 @@
       <div class="container">
         <h2>À propos</h2>
         <div class="card">
-          <p>Actuellement étudiant en <strong>BTS SIO</strong>, je développe mes compétences à travers des projets techniques concrets alliant conception d'architecture, développement d'applications web et mise en place d'infrastructures réseau.</p>
-          <p><strong>Objectifs professionnels :</strong> Valider mon diplôme en consolidant une maîtrise pratique de la gestion de projet informatique, de la virtualisation et du développement web sécurisé, avant de poursuivre vers un cursus supérieur (Bachelor / Master) ou d'intégrer une équipe technique.</p>
+          <p>Je m'appelle <strong>Yanis Kouta-Deassio</strong>, étudiant en <strong>BTS SIO</strong> (après un parcours à l'École IRIS à Paris et l'obtention du Diplôme National du Brevet spécialité Informatique). J'apprécie la résolution de problèmes techniques, le développement web et le travail en équipe.</p>
+          <p><strong>Centres d'intérêt :</strong> Basketball (membre actif d'une équipe), jeux vidéo et dessin.</p>
+          <p><strong>Objectifs professionnels :</strong> Valider mon BTS SIO en consolidant mes compétences en virtualisation, réseau et développement web, puis poursuivre vers une formation supérieure ou un stage/poste en informatique.</p>
         </div>
       </div>
     </section>
@@ -56,27 +62,27 @@
         <h2>Compétences</h2>
         <div class="grid-3">
           <article class="card">
-            <h3>Développement Web & Applicatif</h3>
+            <h3>Développement Web &amp; Données</h3>
             <ul>
-              <li>HTML5, CSS3 (Responsive Design), JavaScript</li>
-              <li>PHP / Node.js, architecture Frontend / Backend</li>
-              <li>Bases de données relationnelles (MySQL / PostgreSQL)</li>
+              <li>Développement de pages et sites web (HTML5, CSS3, JavaScript)</li>
+              <li>Bases de données et langages informatiques</li>
+              <li>Résolution de problèmes techniques et diagnostic</li>
             </ul>
           </article>
           <article class="card">
-            <h3>Systèmes, Réseaux & Virtualisation</h3>
+            <h3>Systèmes, Réseaux &amp; Architecture</h3>
             <ul>
-              <li>Administration Linux & Windows Server</li>
-              <li>Virtualisation (Proxmox, VMware)</li>
-              <li>Adressage IP, DNS, DHCP, routage, pare-feu, tests réseau (ping)</li>
+              <li>Conception d'architectures multi-VM (Web, Applicatif, BDD)</li>
+              <li>Préparation de machines virtuelles et adressage IP</li>
+              <li>Tests de connectivité (<code>ping</code>) et sécurisation (HTTPS/SSL)</li>
             </ul>
           </article>
           <article class="card">
-            <h3>Outils & Méthodes</h3>
+            <h3>Méthodes, Outils &amp; Langues</h3>
             <ul>
-              <li>Gestion de versions : Git & GitHub / GitHub Desktop</li>
-              <li>Gestion de projet en équipe : Trello, documentation technique</li>
-              <li>Veille technologique et cybersécurité de base (HTTPS/SSL)</li>
+              <li>Communication, travail en binôme / équipe et suivi sur Trello</li>
+              <li>Gestion de versions avec Git / GitHub et GitHub Pages</li>
+              <li>Langues : Français (courant)</li>
             </ul>
           </article>
         </div>
@@ -90,50 +96,64 @@
         <article class="card project-card">
           <div class="project-header">
             <div>
-              <span class="tag">Projet en binôme • En cours</span>
-              <h3>NovaSpace — Application web de gestion et réservation de salles & matériel</h3>
+              <span class="tag">Projet en binôme • Architecture &amp; Préparation Lab</span>
+              <h3>NovaSpace — Application web de gestion et réservation de salles &amp; matériel</h3>
             </div>
           </div>
 
           <div class="project-grid">
             <div>
-              <h4>Contexte du projet</h4>
-              <p>Projet réalisé en binôme dans le cadre du BTS SIO visant à concevoir, déployer et sécuriser une solution complète de gestion et de réservation de salles et de matériel informatique.</p>
+              <h4>1. Contexte du projet</h4>
+              <p>Projet mené en binôme en BTS SIO pour concevoir et mettre en place une solution permettant de gérer et réserver des salles et du matériel informatique sur une infrastructure dédiée.</p>
 
-              <h4>Objectifs</h4>
+              <h4>2. Objectifs</h4>
               <ul>
-                <li>Permettre aux utilisateurs de consulter et réserver des salles ou équipements en ligne.</li>
-                <li>Offrir une interface d'administration sécurisée et une infrastructure multi-machines fiable.</li>
+                <li>Offrir aux utilisateurs un accès simple pour consulter et réserver des salles ou équipements.</li>
+                <li>Séparer clairement les rôles (serveur web, serveur applicatif, base de données) sur une architecture fiable.</li>
               </ul>
 
-              <h4>Technologies utilisées</h4>
+              <h4>3. Technologies utilisées</h4>
               <ul>
-                <li><strong>Applicatif :</strong> HTML5, CSS3, JavaScript, PHP / Node.js, MySQL / PostgreSQL.</li>
-                <li><strong>Infrastructure :</strong> Hyperviseur (Proxmox / VMware), 3 VM Linux (Web, Applicatif, BDD), Nginx/Apache, SSL/HTTPS.</li>
-                <li><strong>Collaboration :</strong> Trello, GitHub Desktop.</li>
+                <li><strong>Applicatif :</strong> HTML5, CSS3, JavaScript, langage serveur / API, base de données relationnelle.</li>
+                <li><strong>Infrastructure &amp; Lab :</strong> Machines virtuelles (Linux), configuration réseau, adresses IP, commandes de test (<code>ping</code>), HTTPS/SSL.</li>
+                <li><strong>Organisation :</strong> Trello (suivi des tâches) et GitHub.</li>
               </ul>
+
+              <h4>4. Étapes de réalisation</h4>
+              <ol>
+                <li>Cadrage du besoin et échanges en binôme sur l'architecture du projet.</li>
+                <li>Élaboration et validation du schéma technique (VM1 Web, VM2 Applicatif, VM3 BDD) et répartition des tâches sur Trello.</li>
+                <li>Préparation du passage en TP / Lab : identification des machines, OS, adresses IP et plan de tests réseau (<code>ping</code>).</li>
+              </ol>
             </div>
 
             <div>
-              <h4>Étapes de réalisation</h4>
-              <ol>
-                <li>Analyse des besoins et définition de l'architecture globale (séparation applicative et infrastructure).</li>
-                <li>Validation du schéma technique (VM1 Web, VM2 Applicatif, VM3 BDD) et mise en place du suivi sur Trello.</li>
-                <li><em>À venir en TP :</em> Création des VM, plan d'adressage IP, configuration réseau et tests de connectivité (<code>ping</code>).</li>
-              </ol>
+              <h4>5. Difficultés rencontrées</h4>
+              <p>Deux visions différentes du schéma d'architecture ont émergé au départ entre l'approche applicative et l'approche infrastructure, avec des tâches à clarifier dans le binôme.</p>
 
-              <h4>Difficultés rencontrées & Solutions</h4>
-              <p><strong>Difficulté :</strong> Harmoniser deux approches différentes du schéma d'architecture entre le volet applicatif et le volet infrastructure.</p>
-              <p><strong>Solution :</strong> Confrontation des deux propositions, fusion des explications techniques dans une architecture unifiée et découpage clair des tâches sur Trello.</p>
+              <h4>6. Solutions apportées</h4>
+              <p>Nous avons confronté les deux schémas, fusionné nos explications techniques dans une architecture commune et structuré le suivi sur Trello avant de lancer les manipulations en TP.</p>
 
-              <h4>Résultat final & Compétences acquises</h4>
-              <p>Architecture fonctionnelle et technique validée, prête pour le déploiement en environnement de lab. Compétences mobilisées : <em>Gérer le patrimoine informatique</em>, <em>Travailler en mode projet</em>, <em>Mettre à disposition un service informatique</em>.</p>
+              <h4>7. Résultat final</h4>
+              <p>Architecture cohérente et validée en binôme, prête pour le déploiement des machines virtuelles, la configuration réseau et la collecte des preuves de test (commandes, captures d'écran, résultats).</p>
+
+              <h4>8. Compétences acquises</h4>
+              <ul>
+                <li>Concevoir et documenter une architecture technique en binôme.</li>
+                <li>Organiser un projet avec Trello et suivre la démarche « Projet → TP → réalisation → preuve → portfolio ».</li>
+                <li>Préparer les vérifications réseau et système en environnement de lab.</li>
+              </ul>
             </div>
           </div>
 
-          <!-- Emplacement pour captures d'écran -->
+          <!-- Preuves & Journal de TP / Lab -->
           <div class="screenshot-placeholder">
-            <p><strong>Preuves & Captures d'écran :</strong> Emplacement prévu pour le schéma d'architecture NovaSpace et les futures captures des tests réseau (<code>ping</code>, configuration IP, machines virtuelles).</p>
+            <h4>Preuves &amp; Suivi de Lab / TP (à compléter au fil des séances)</h4>
+            <ul>
+              <li><strong>Schéma d'architecture &amp; plan d'adressage :</strong> à déposer dans <code>assets/</code> puis afficher ici.</li>
+              <li><strong>Commandes &amp; tests réseau :</strong> noter les commandes exécutées (ex. configuration IP, <code>ping</code>), le résultat obtenu et les éventuels correctifs.</li>
+              <li><strong>Captures d'écran :</strong> ajouter les captures des VM, des tests et des solutions apportées aux incidents rencontrés.</li>
+            </ul>
           </div>
         </article>
       </div>
@@ -145,14 +165,14 @@
         <h2>Stages</h2>
         <div class="grid-2">
           <article class="card">
-            <h3>Stage de 1ère année — BTS SIO</h3>
-            <p class="meta">Entreprise : [Nom de l'entreprise] • Durée : 5 à 6 semaines</p>
-            <p><strong>Missions effectuées :</strong> Support utilisateurs, maintenance du parc informatique, participation à la documentation et découverte de l'infrastructure réseau.</p>
+            <h3>Stage — Opérateur projectionniste</h3>
+            <p class="meta">Cinéma Le Village • Neuilly-sur-Seine • 12/2022 - 12/2022</p>
+            <p><strong>Missions &amp; apports :</strong> Première expérience en milieu professionnel ayant permis de renforcer la rigueur, l'autonomie et la communication sur le terrain.</p>
           </article>
           <article class="card">
-            <h3>Stage de 2ème année — BTS SIO</h3>
-            <p class="meta">Entreprise : [À compléter] • Durée : 5 à 6 semaines</p>
-            <p><strong>Missions prévues :</strong> Déploiement ou développement d'une solution technique répondant aux besoins de l'organisation d'accueil.</p>
+            <h3>Stages en informatique — BTS SIO</h3>
+            <p class="meta">À compléter au fil des périodes de stage BTS SIO</p>
+            <p><strong>Missions prévues :</strong> Support technique, administration système/réseau ou développement web en entreprise selon les missions confiées.</p>
           </article>
         </div>
       </div>
@@ -163,9 +183,9 @@
       <div class="container">
         <h2>Veille technologique</h2>
         <div class="card">
-          <h3>Sujet étudié : La virtualisation légère et la sécurisation des architectures web</h3>
-          <p><strong>Outils de veille utilisés :</strong> Flux RSS (Feedly), alertes Google, documentation officielle et sites spécialisés en cybersécurité et administration système.</p>
-          <p><strong>Synthèse :</strong> Suivi des bonnes pratiques d'isolation des services (séparation serveur web, serveur applicatif et base de données), généralisation du chiffrement TLS/HTTPS et durcissement des serveurs Linux.</p>
+          <h3>Sujet : Sécurisation des architectures web, virtualisation et bonnes pratiques réseau</h3>
+          <p><strong>Outils :</strong> Veille régulière via documentations techniques, articles spécialisés en systèmes/réseaux et suivi des évolutions du web.</p>
+          <p><strong>Points clés :</strong> Isolation des services (web, applicatif, base de données), chiffrement HTTPS, tests de connectivité et documentation rigoureuse des configurations.</p>
         </div>
       </div>
     </section>
@@ -175,12 +195,51 @@
       <div class="container">
         <h2>Curriculum Vitae</h2>
         <div class="card cv-box">
-          <p>Consultez ou téléchargez mon CV complet au format PDF pour retrouver le détail de ma formation, mes expériences et mes compétences techniques.</p>
-          <div class="hero-actions">
-            <a href="assets/CV_Yanis_BTS_SIO.pdf" target="_blank" rel="noopener" class="btn btn-primary">Consulter le CV (PDF)</a>
-            <a href="assets/CV_Yanis_BTS_SIO.pdf" download class="btn btn-outline">Télécharger le CV</a>
+          <div class="cv-header">
+            <div>
+              <h3>Yanis Kouta-Deassio</h3>
+              <p class="meta">Étudiant en informatique (BTS SIO) • Neuilly-sur-Seine / Paris</p>
+            </div>
+            <div class="hero-actions">
+              <a href="assets/CV_Yanis_Kouta-Deassio.pdf" target="_blank" rel="noopener" class="btn btn-primary">Consulter le CV (PDF)</a>
+              <a href="assets/CV_Yanis_Kouta-Deassio.pdf" download class="btn btn-outline">Télécharger le CV (PDF)</a>
+            </div>
           </div>
-          <p class="note"><em>Note : Pensez à placer votre fichier <code>CV_Yanis_BTS_SIO.pdf</code> dans le dossier <code>assets/</code>.</em></p>
+
+          <div class="cv-summary-grid">
+            <div>
+              <h4>Profil</h4>
+              <p>Étudiant en informatique à la recherche d'opportunités et d'expériences professionnelles pour mettre à profit ma capacité à résoudre des problèmes techniques, développer des pages web et travailler en équipe.</p>
+
+              <h4>Expérience</h4>
+              <p><strong>Opérateur projectionniste</strong> — Cinéma Le Village, Neuilly-sur-Seine (12/2022 - 12/2022).</p>
+
+              <h4>Centres d'intérêt</h4>
+              <ul>
+                <li>Basketball : membre actif d'une équipe</li>
+                <li>Passion pour les jeux vidéo et le dessin</li>
+              </ul>
+            </div>
+
+            <div>
+              <h4>Formation</h4>
+              <ul>
+                <li><strong>BTS SIO</strong> (en cours)</li>
+                <li><strong>École IRIS</strong> (Paris, 75017) — Diplôme National du Brevet : Informatique</li>
+              </ul>
+
+              <h4>Compétences</h4>
+              <ul>
+                <li>Capacité à résoudre des problèmes techniques</li>
+                <li>Capacité à développer une page web (HTML)</li>
+                <li>Connaissance des bases de données et du langage informatique</li>
+                <li>Communication et travail en équipe</li>
+              </ul>
+
+              <h4>Langues</h4>
+              <p>Français : Courant</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -191,11 +250,13 @@
         <h2>Contact</h2>
         <div class="grid-2">
           <div class="card">
-            <h3>Coordonnées professionnelles</h3>
+            <h3>Coordonnées</h3>
             <ul class="contact-list">
-              <li><strong>Email professionnel :</strong> yanis.contact@exemple.fr</li>
-              <li><strong>GitHub :</strong> <a href="https://github.com/" target="_blank" rel="noopener">github.com/yanis-sio</a></li>
-              <li><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/" target="_blank" rel="noopener">linkedin.com/in/yanis-sio</a></li>
+              <li><strong>Nom :</strong> Yanis Kouta-Deassio</li>
+              <li><strong>Email :</strong> <a href="mailto:yanis.koutadeassio10@gmail.com">yanis.koutadeassio10@gmail.com</a></li>
+              <li><strong>Téléphone :</strong> <a href="tel:0621190315">06 21 19 03 15</a></li>
+              <li><strong>Localisation :</strong> 4 Avenue de Bretteville, 92200 Neuilly-sur-Seine</li>
+              <li><strong>GitHub :</strong> <a href="https://github.com/koutadeassioyanis-beep/portfolio-bts-sio" target="_blank" rel="noopener">github.com/koutadeassioyanis-beep/portfolio-bts-sio</a></li>
             </ul>
           </div>
           <form id="contact-form" class="card" novalidate>
@@ -219,7 +280,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>© <span id="year"></span> Yanis — Portfolio BTS SIO • Réalisé en HTML5, CSS3 & JavaScript</p>
+      <p>© <span id="year"></span> Yanis Kouta-Deassio — Portfolio BTS SIO • HTML5, CSS3 &amp; JavaScript</p>
     </div>
   </footer>
 
